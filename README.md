@@ -56,7 +56,7 @@ replace github.com/giantswarm/clustertest => /path/to/clustertest
 ### ⚙️ Running Tests in CI
 
 > [!IMPORTANT]
-> These tests don't run in CI. mc-bootstrap, which ran them, is replaced by [mctl](https://github.com/giantswarm/mctl), whose ephemeral MC pipelines don't run them.
+> These tests don't run in CI. mc-bootstrap ran them; its replacement, [mctl](https://github.com/giantswarm/mctl), does not.
 
 ## ➕ Adding Tests
 
