@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Changed
+
+- README: drop the mc-bootstrap CI references; these tests don't run in CI.
+
 ## [2.0.11] - 2026-11-17
 
 ### Changed
