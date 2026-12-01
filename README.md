@@ -56,9 +56,7 @@ replace github.com/giantswarm/clustertest => /path/to/clustertest
 ### ⚙️ Running Tests in CI
 
 > [!IMPORTANT]
-> Currently it's only supported running these tests in CI as part of the [mc-bootstrap](https://github.com/giantswarm/mc-bootstrap) CI PipelineRuns.
->
-> There is no support _yet_ for running changes in a PR against this repo.
+> These tests don't run in CI. mc-bootstrap ran them; its replacement, [mctl](https://github.com/giantswarm/mctl), does not.
 
 ## ➕ Adding Tests
 
@@ -108,5 +106,4 @@ The `suite_test.go` should mostly be the same across test suites so it will like
 ## Resources
 
 * [`clustertest` documentation](https://pkg.go.dev/github.com/giantswarm/clustertest)
-* [CI Tekton Pipeline](https://github.com/giantswarm/mc-bootstrap/blob/main/tekton/pipelines/build-image-generate-mc.yaml)
 * [Ginkgo docs](https://onsi.github.io/ginkgo/)
